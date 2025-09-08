@@ -1,0 +1,37 @@
+[
+  {
+    "id": "room-001",
+    "name": "Conference Room A",
+    "capacity": 12,
+    "description": "Large conference room with projector and whiteboard",
+    "amenities": ["Projector", "Whiteboard", "Video Conferencing", "WiFi"]
+  },
+  {
+    "id": "room-002", 
+    "name": "Meeting Room B",
+    "capacity": 6,
+    "description": "Small meeting room perfect for team discussions",
+    "amenities": ["Whiteboard", "WiFi", "Phone"]
+  },
+  {
+    "id": "room-003",
+    "name": "Boardroom",
+    "capacity": 16,
+    "description": "Executive boardroom with premium facilities",
+    "amenities": ["Large Display", "Video Conferencing", "Premium Audio", "WiFi"]
+  },
+  {
+    "id": "room-004",
+    "name": "Creative Space",
+    "capacity": 8,
+    "description": "Open creative space with flexible seating",
+    "amenities": ["Moveable Furniture", "Whiteboard Walls", "WiFi"]
+  },
+  {
+    "id": "room-005",
+    "name": "Phone Booth",
+    "capacity": 2,
+    "description": "Private space for calls and small meetings",
+    "amenities": ["Soundproof", "Phone", "WiFi"]
+  }
+]
