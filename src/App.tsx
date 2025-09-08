@@ -26,7 +26,7 @@ export default function App() {
     <div className="min-h-screen bg-gray-50">
       <header className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-4 py-6">
-          <h1 className="text-3xl font-bold text-gray-900">Room Booking System</h1>
+          <h1 className="text-3xl font-bold text-gray-900">HISP Rwanda Room Booking System</h1>
           <p className="text-gray-600 mt-2">Book meeting rooms and collaborative spaces</p>
         </div>
       </header>
@@ -37,7 +37,7 @@ export default function App() {
           <div className="lg:col-span-1">
             <div className="bg-white rounded-lg shadow-sm border p-6">
               <h2 className="text-xl font-semibold mb-4">Available Rooms</h2>
-              <RoomList 
+              <RoomList
                 rooms={roomsData}
                 selectedRoom={selectedRoom}
                 onRoomSelect={setSelectedRoom}
@@ -60,7 +60,7 @@ export default function App() {
                   className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
-              
+
               <BookingCalendar
                 bookings={bookings || []}
                 rooms={roomsData}
@@ -89,6 +89,12 @@ export default function App() {
       )}
 
       <Toaster />
+
+      <footer>
+        <div className="py-6 text-center text-gray-500 text-sm bg-white">
+          &copy; {new Date().getFullYear()} HISP Rwanda. All rights reserved.
+        </div>
+      </footer>
     </div>
   );
 }
